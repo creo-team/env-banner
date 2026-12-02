@@ -17,7 +17,7 @@ permissions:
 
 jobs:
   release:
-    runs-on: creo-latest
+    runs-on: creo-small
     steps:
       - uses: actions/checkout@v4
         with:
