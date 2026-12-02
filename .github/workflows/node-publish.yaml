@@ -11,7 +11,7 @@ on:
 
 jobs:
   publish:
-    runs-on: creo-latest
+    runs-on: creo-small
     permissions:
       contents: read
       id-token: write
